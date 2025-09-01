@@ -1,0 +1,209 @@
+body{
+    margin: 0px;
+    padding-top: 60px;
+    padding-left: 100px;
+    padding-right: 100px;
+    height: 1000px;
+    background-color: rgb(248, 248, 248);
+}
+
+.header{
+    border-bottom-width:1px ;
+    border-bottom-style: solid ;
+    border-bottom-color:rgb(204, 197, 197) ;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    top:0;
+    left: 0;
+    right: 0;
+    background-color:white;
+    z-index:100 ;
+}
+.left-section{
+    display: flex;
+    align-items: center;
+}
+.menu{
+height:20px;
+margin-left: 25px;
+margin-right: 25px;
+}
+.youtube-logo{
+height:20px;
+}
+.middle-section{
+    flex:1;
+    margin-left: 70px;
+    margin-right: 35px; 
+    max-width:700px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.mid1{
+height: 37px;
+width: 43px;
+}
+.button1{
+border-width: 1px;
+border-style: solid;
+border-color: gray;
+background-color: rgb(240, 240, 240);
+margin-right: 15px;
+}
+
+.mid2{
+height: 40px;
+border-radius: 50px;
+background-color: rgb(240, 240, 240);
+}
+.search-bar{
+height: 40px;
+width: 500px;
+padding-left: 12px;
+font-size: 16px;
+border-width: 1px;
+border-style: solid;
+border-color: gray;
+box-shadow: inset 1px 0.5px 3px rgb(0, 0, 0.5);
+}
+.right-section{
+     width: 300px;
+     display: flex;
+     align-items: center;
+     justify-content: end;
+     gap: 30px;
+}
+.ic3{
+height: 30px;
+width: 30px;
+}
+.bell{
+height: 30px;
+width: 30px;
+}
+.bell-1{
+    position: relative;
+}
+.bell-2{
+    position:absolute;
+    top:-2px;
+    right: 0px;
+    background-color: rgb(214, 34, 34);
+    border-radius: 50px;
+    font-family: arial;
+    color: white;
+    padding-left: 3.5px;
+    padding-top: 2.5px;
+    padding-bottom: 1.5px;
+    padding-right: 4.5px;
+
+}
+.masha{
+border-radius: 50px;
+height: 30px;
+width: 30px;
+}
+.tumbnail{
+      width:100%;
+      height: 200px;
+}
+.container1{
+    margin-bottom: 10px;
+    position: relative;
+}
+.video-title{
+font-family:cursive;
+width: 287px;
+margin-top: 0px;
+}
+.video-author{
+    font-family: Arial;
+    font-weight:lighter;
+    font-size: 15px;
+    color: gray;
+}
+.video-stats{
+    font-family: Arial;
+    font-weight:lighter;
+    font-size: 15px;
+    color: gray; 
+}
+ 
+.profile-img{
+    border-radius: 30px;
+    height: 30px;
+    width: 30px;
+}
+.container2{
+    display: grid;
+    grid-template-columns: 70px 800px;
+}
+.video-preview{
+    display: grid;
+    grid-template-columns: 400px 400px 400px;
+     column-gap:30px;
+     row-gap: 10px;
+     margin-top: 30px;
+}
+.time{
+    padding: 1px;
+    position: absolute;
+    background-color: black;
+    font-family: system-ui, Roboto;
+    border-radius: 3px;
+    font-weight:1000px;
+    font-size: smaller;
+    color: aliceblue;
+    bottom:10px;
+    right:10px
+}
+.sidebar-link{
+  height: 100px;
+   display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.sidebar-link div{
+    font-family: Roboto,Arial;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.sidebar-link:hover{
+    background-color:rgba(248,248,248);
+}
+.sidebar{
+    background-color:white ;
+    width: 80px;
+    position: fixed;
+    top: 55px;
+    left: 0;
+    right: 0;
+   padding-top: 20px;
+   cursor: pointer;
+}
+.home-icon{
+    height: 50px;
+    width: 50px;
+}
+.shorts-icon{
+    height: 50px;
+    width: 50px;
+}
+.lib-icon{
+    height: 30px;
+    width:30px;
+}
+.sub-icon{
+    height: 30px;
+    width:30px;
+}
+.exe-icon{
+    height: 30px;
+    width:30px;
+}
