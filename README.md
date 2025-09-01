@@ -35,7 +35,8 @@ Clean the design a bit more
 ---
 
  📸 Screenshot
-   you.png
+ 
+![Screenshot](you.png)
 
 
 🙌 Note
