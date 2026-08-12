@@ -19,7 +19,7 @@ Just static design, no real functionality
 
 🛠 Built With
 
-HTML5
+HTML5 <br>
 CSS3
 
 ---
