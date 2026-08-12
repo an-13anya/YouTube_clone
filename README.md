@@ -20,8 +20,8 @@ Just static design, no real functionality
 🛠 Built With
 
 HTML5
-
 CSS3
+
 ---
 
 🚀 Things to Improve Later
